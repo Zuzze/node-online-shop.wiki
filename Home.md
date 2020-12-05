@@ -39,4 +39,4 @@ The main idea is to use **MVC** approach:
 - Password encryption - `bcrypt`
 - Protecting from CSRF - `csurf`
 
-### [[Sending emails - `sendgrid`|Sending emails (SendGrid)]]
+### [[Sending emails - SendGrid|Sending emails (SendGrid)]]
