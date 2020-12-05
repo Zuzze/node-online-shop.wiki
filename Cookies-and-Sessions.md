@@ -1,7 +1,3 @@
-# 🔒 Authentication
-
-In pure node.js web app, authentication can be slightly different than when using REST APIs. This page tells you what to take into account regarding authentication when designing pure full-stack node web app.
-
 ### 🍪 Cookies and sessions
 **Cookies** are tool to save data on _client-side_ (in browser)
 
