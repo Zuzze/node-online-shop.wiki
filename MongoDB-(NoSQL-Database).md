@@ -1,4 +1,3 @@
-# 🍃 MongoDB (NoSQL Database)
 This is one of the ways to store data on the backend on node.js app.
 
 ## Characteristics of NoSQL database
