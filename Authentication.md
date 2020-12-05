@@ -1,7 +1,6 @@
-# 🔒 Authentication
 Things to take into account when designing full-stack node.js authentication system
 
-## 🍪 Cookies and sessions
+# 🍪 Cookies and sessions
 **Cookies** are tool to save data on _client-side_ (in browser)
 
 - Pro: Cookies can be used to share data globally without exposing global data to users.
@@ -49,7 +48,7 @@ destroy session after user disconnected (logout)
 req.session.destroy()
 ```
 
-## 🔑 bcrypt - Password encryption
+# 🔑 bcrypt - Password encryption
 [bcrypt](https://www.npmjs.com/package/bcrypt) is a npm library to help you hash passwords. In production environment, one should never have passwords as human readable strings to ensure security.
 `````
 const bcrypt = require("bcryptjs");
@@ -63,7 +62,7 @@ compare hashed password when user logging in
 bcrypt.compare(password, user.password);
 ````
 
-## 👊 csurf - protection agains CSRF attacks
+# 👊 csurf - protection agains CSRF attacks
 Cross-Site Request Forgery (CSRF) is an attack that forces an end user to execute unwanted actions on a web application in which they're currently authenticated. This can happen for example when user clicks a link in email that takes to another fake but real looking view and this fake view sends request to real server.
 
 [csurf](https://www.npmjs.com/package/csurf) adds CSRF token into views and on the backend accepts only requests that have valid token to avoid intruders using external views to send requests.
