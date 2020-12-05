@@ -8,9 +8,9 @@ This is one of the ways to store data on the backend on node.js app.
 - Great performance for mass read/write requests
 - one of the most common NoSQL databases is [MongoDB](https://www.mongodb.com/cloud/atlas/lp/try2) that uses fast BSON data format on the background (converted from js obj automatically)
 
-# 🍃 Using MongoDB
+# Using MongoDB
 
-## Option 1: Use pure mongoDB
+## 🍃 Option 1: Use pure mongoDB
 
 app.js
 
@@ -61,7 +61,7 @@ exports.getDb = getDb;
 - Update one: `db.collection("products").updateOne({ _id: this._id }, { $set: this });`
 - Delete one: `db.collection("products").deleteOne({ _id: new mongodb.ObjectId(prodId)})`
 
-## Option 2: Use MongoDB with Mongoose
+## :monkey: Option 2: Use MongoDB with Mongoose
 
 Mongoose is Object-Document Mapping (ODM) library for MongoDB, similar what Sequelize is for MySQL. It simplifies the mongoDB syntax.
 
