@@ -38,3 +38,5 @@ The main idea is to use **MVC** approach:
 - Cookies & Sessions
 - Password encryption - `bcrypt`
 - Protecting from CSRF - `csurf`
+
+### [[Sending emails - `sendgrid`|Sending emails (SendGrid)]]
