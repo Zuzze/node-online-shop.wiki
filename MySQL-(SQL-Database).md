@@ -1,5 +1,3 @@
-# 🐬 MySQL (SQL Database)
-
 MySQL is one way to store backend data in a SQL (Structured Query Language) database on node.js app.
 
 ## Characteristics of SQL Database
@@ -16,7 +14,7 @@ SELECT * FROM USERS WHERE age > 30
 ```
 - MySQL is one of the most popular SQL databases
 
-## using MySQL
+## 🐬 using MySQL
 ### Option 1: write queries as Strings with MySQL
 
 `utils/database.js`
