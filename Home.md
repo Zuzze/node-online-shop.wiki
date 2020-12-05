@@ -17,6 +17,7 @@ The main idea is to use **MVC** approach:
 - 🛒 View cart
 - 💳  Make order
 - 🧾 noteView orders
+- Receive welcome email after signup
 
 ### Admin
 - 🔒 Authentication
