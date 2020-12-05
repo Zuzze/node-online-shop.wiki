@@ -1,4 +1,7 @@
-### 🍪 Cookies and sessions
+# 🔒 Authentication
+Things to take into account when designing full-stack node.js authentication system
+
+## 🍪 Cookies and sessions
 **Cookies** are tool to save data on _client-side_ (in browser)
 
 - Pro: Cookies can be used to share data globally without exposing global data to users.
@@ -45,3 +48,9 @@ destroy session after user disconnected (logout)
 ```
 req.session.destroy()
 ```
+
+## 🔑 bcrypt - Password encryption
+[bcrypt](https://www.npmjs.com/package/bcrypt) is a npm library to help you hash passwords. In production environment, one should never have passwords as human readable strings to ensure security.
+
+## 👊 csurf - protection agains CSRF attacks
+[csurf](https://www.npmjs.com/package/csurf)
