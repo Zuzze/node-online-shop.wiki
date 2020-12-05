@@ -27,14 +27,14 @@ The main idea is to use **MVC** approach:
 ## Table of contents
 
 ### Passing data between routes
-- [Dynamic routing](Dynamic Routing)
+- [[Dynamic routing|Dynamic Routing]]
 
 ### Storing data
-- [Database option 1: Local database](Local JSON Database)
-- [Database option 2: MySQL (SQL)](MySQL (SQL Database))
-- [Database option 3: MongoDB (NoSQL)](MongoDB (NoSQL Database))
+- [[Database option 1: Local JSON database|Local JSON Database]]
+- [[Database option 2: MySQL (SQL)|MySQL (SQL Database)]]
+- [[Database option 3: MongoDB (NoSQL)|MongoDB (NoSQL Database)]]
 
-### [Authentication](Authentication)
+### [[Authentication|Authentication]]
 - Cookies & Sessions
 - Password encryption - `bcrypt`
 - Protecting from CSRF - `csurf`
