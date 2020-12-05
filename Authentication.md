@@ -1,5 +1,4 @@
-# 🔒 Authentication
-Things to take into account when designing full-stack node.js authentication system
+Things to take into account when designing full-stack node.js authentication system.
 
 ## 🍪 Cookies and sessions
 **Cookies** are tool to save data on _client-side_ (in browser)
