@@ -30,11 +30,11 @@ The main idea is to use **MVC** approach:
 - [Dynamic routing](Dynamic Routing)
 
 ### Storing data
-- [Database option 1: Local database](Local database)
-- [Database option 2: MySQL (SQL)](MySQL)
-- [Database option 3: MongoDB (NoSQL)](MongoDB)
+- [Database option 1: Local database](Local JSON Database)
+- [Database option 2: MySQL (SQL)](MySQL (SQL Database))
+- [Database option 3: MongoDB (NoSQL)](MongoDB (NoSQL Database))
 
-### Authentication
-- [Cookies & Sessions](Cookies & Sessions)
-- [Password encryption - `bcrypt`](Password encryption - bcrypt)
-- [Protecting from CSRF - `csurf`](Protecting from CSRF - csurf)
+### [Authentication](Authentication)
+- Cookies & Sessions
+- Password encryption - `bcrypt`
+- Protecting from CSRF - `csurf`
