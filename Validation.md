@@ -8,12 +8,13 @@ Improves user experience but does not ensure security as user can manipulate cli
 ## Server-side validation
 Server-side validation is always required to guarantee security. It is not visible for user but done on the background when POST request are sent.
 
-Installation
+### Installation
 ````
 npm install --save express-validator
 ````
 This package includes [validator.js](https://github.com/validatorjs/validator.js) that has plenty of validators built in like `.isEmail()`, `.isAlphanumeric`, `.isCreditCard`tec
 
+### Add validators into routes
 /router/auth.js: add checks into middleware and send errors as part of the request to controller. We can use sanitizers like `normalizeEmail()` and `trim()` to transform all letters to lowercase and remove white spaces.
 ````
 const { check, body } = require("express-validator/check");
@@ -35,6 +36,7 @@ router.post(
 );
 ````
 
+### Handle validator errors in controllers
 authController: read errors from request
 by saving form input into `oldInput`, we can prefill the form again so user does not have to refill everything in case an error occurs
 ````
@@ -60,7 +62,7 @@ exports.postLogin = async (req, res, next) => {
   }
 
 ````
-Custom validator
+### Custom validator
 ````
 check("email").custom((value, { req }) => {
   if (value === 'test@test.com') {
