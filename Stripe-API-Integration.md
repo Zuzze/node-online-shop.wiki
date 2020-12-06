@@ -9,6 +9,11 @@ You need to create a free account on Stripe and create API key under left panel 
 2. Stripe API returns token that can be used to confirm the payment on server side
 3. Payment confirmation is sent to Stripe
 
+Install Stripe
+````
+npm install --save stripe
+````
+
 Add this script to a view where you have the pay button
 ````
 <script>
@@ -22,7 +27,7 @@ Add this script to a view where you have the pay button
 </script>
 ````
 
-Add this to controller where you handle payment
+Add this to controller where you handle payment (remember Math.round(), otherwise redirect to payment page breaks)
 ````
 const stripe = require("stripe")('sk_test_<rest_of_your_key>);
 
@@ -32,7 +37,7 @@ const stripe = require("stripe")('sk_test_<rest_of_your_key>);
             return {
               name: p.productId.title,
               description: p.productId.description,
-              amount: p.productId.price * 100,
+              amount: Math.round(p.productId.price * 100),
               currency: "usd",
               quantity: p.quantity
             };
@@ -43,3 +48,5 @@ const stripe = require("stripe")('sk_test_<rest_of_your_key>);
             req.protocol + "://" + req.get("host") + "/checkout/cancel"
         });
 ````
+
+Note that in real application it is recommended to use custom success url from stripe using web hooks
